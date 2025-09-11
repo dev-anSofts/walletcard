@@ -10,12 +10,15 @@ import SwiftData
 
 struct ContentView: View {
     var body: some View {
-        ZStack{
+        
+        HStack{
+            Text("Hello, World")
             Image(systemName: "globe")
         }
+        .foregroundStyle(.tint)
     }
 }
+
 #Preview {
     ContentView()
-        .modelContainer(for: Item.self, inMemory: true)
 }
