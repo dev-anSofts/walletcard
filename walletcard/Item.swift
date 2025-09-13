@@ -19,8 +19,12 @@ import SwiftData
 @Model
 final class Item {
     var timestamp: Date
+    var displayNumber: Int
+    var name: String?
     
-    init(timestamp: Date) {
+    init(timestamp: Date, displayNumber: Int, name: String? = nil) {
         self.timestamp = timestamp
+        self.displayNumber = displayNumber
+        self.name = name
     }
 }
